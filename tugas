@@ -1,0 +1,22 @@
+import java.until.sccanner;
+public class {
+    public statid void main(string[]args){
+        scanner ns = new sccanner(system.in);
+        double sisi, alas, tinggi, luas, keliling;
+        system.out.println("menghitung luas dan keliling segitiga");
+        system.out.println("masukkan alas segitiga:");
+        alas = ns.nextdouble();
+
+        system.out.println("masukkan tinggi segitiga:");
+        tinggi= ns.nextdouble();
+        sisi = math.sqrt((alas*alas)+(tinggi*tinggi));
+        luas = 0,5 * alas * tinggi;
+        keliling = alas + tinggi + sisi;
+        
+        system.out.println("luas segitiga :" + luas);
+        system.out.println("keliling segitiga :") + keliling;
+        syestem.out.println("alas segitiga :" + alas);
+        system.out.println("tinggi segitiga :" + tinggi);
+        
+    }
+}
